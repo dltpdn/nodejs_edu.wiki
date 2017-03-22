@@ -1,6 +1,9 @@
 > Drawing Chatting Workshop을 위한 제공 파일입니다.
 동작이 가능하게 완성하고, drawing.js 서버를 구현하세요.
 
+![](https://cloud.githubusercontent.com/assets/661959/24202442/5a9b4e90-0f56-11e7-8096-dcf5c5f1d607.png)
+
+
 ```html
 <!DOCTYPE html>
 <html>
