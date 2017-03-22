@@ -16,7 +16,7 @@
 
 ```sql
     CREATE TABLE board (
-        id     INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+        _id     INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
         title TEXT NOT NULL,
         content TEXT ,
         writer VARCHAR(20)
