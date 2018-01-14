@@ -1,7 +1,7 @@
 ## [WorkdShop] Chatting
 
 > Chatting Workshop을 완성하기 위해 제공 하는 HTML 파일입니다.
-> 아래의 코드를 활용해서 TODO 부분을 완성하고, chatt.js 서버를 구현하세요.
+> 아래의 코드를 활용해서 TODO 부분을 완성하고, chat.js 서버를 구현하세요.
 
 ```html
 <!DOCTYPEhtml>
